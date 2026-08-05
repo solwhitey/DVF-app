@@ -1,6 +1,8 @@
 Flask==2.3.3
 Werkzeug==2.3.7
 pandas==1.5.3
+# pandas 1.5.3 est compilé contre numpy 1.x ; numpy 2 casse l'ABI à l'import.
+numpy==1.26.4
 SQLAlchemy==1.4.52
 psycopg2-binary==2.9.9
 gunicorn==21.2.0
