@@ -24,7 +24,7 @@ vue.$watch('fold_left', function () {
 
 // Définition des variables globales
 
-var MIN_DATE = '2021-01-01'
+var MIN_DATE = '2014-01-01'
 var MAX_DATE = '2025-12-31'
 
 var map = null;
